@@ -14,16 +14,16 @@ sudo .venv/bin/python sniffer.py -i wlo1 -w capture.pcap    # save to pcap
 ## Screenshots
 | First capture | Decoding TCP / UDP |
 |---|---|
-| ![first run](screenshots/02-first-run.png) | ![decode](screenshots/03-decode.png) |
+| ![first run](screenshots/first-run.png) | ![decode](screenshots/decode.png) |
 
 | HTTP in clear text (curl + sniffer) | BPF filter (`-f icmp`) |
 |---|---|
-| ![http](screenshots/04-http-cleartext.png) | ![filter](screenshots/06-bpf-filter.png) |
+| ![http](screenshots/http-cleartext.png) | ![filter](screenshots/bpf-filter.png) |
 
 | pcap read by tcpdump | IPv6 / ICMPv6 |
 |---|---|
-| ![pcap](screenshots/07-pcap.png) | ![ipv6](screenshots/08-ipv6.png) |
+| ![pcap](screenshots/pcap.png) | ![ipv6](screenshots/ipv6.png) |
 
 | Capture summary |
 |---|
-| ![summary](screenshots/09-summary.png) |
+| ![summary](screenshots/summary.png) |
